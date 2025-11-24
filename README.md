@@ -87,7 +87,7 @@ Para configurar o ambiente de desenvolvimento, siga os passos abaixo:
 
 1. **Clone o repositório:**
    ```bash
-   git clone https://github.com/seu-usuario/forum-hub.git
+   git clone https://github.com/ismaellimacarneiro/forum-hub.git
    cd forum-hub
 
 2. **Instale as dependências do Maven:**
